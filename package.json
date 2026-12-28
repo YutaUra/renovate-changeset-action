@@ -10,7 +10,7 @@
   "dependencies": {
     "@actions/core": "1.11.1",
     "glob": "11.1.0",
-    "js-yaml": "4.3.2",
+    "js-yaml": "4.3.3",
     "source-map-support": "0.5.21",
     "ts-pattern": "5.9.2",
     "zod": "3.25.76"
@@ -29,5 +29,5 @@
   "engines": {
     "node": "20.20.2"
   },
-  "packageManager": "pnpm@10.34.9"
+  "packageManager": "pnpm@10.34.10"
 }
