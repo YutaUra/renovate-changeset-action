@@ -1,5 +1,11 @@
 # typescript-action
 
+## 0.0.92
+
+### Patch Changes
+
+- 05bb160: false
+
 ## 0.0.91
 
 ### Patch Changes
